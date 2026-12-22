@@ -1,22 +1,21 @@
-<img src="assets/header.svg" alt="Sümmeyye Feyza Yıldız — physics engineering, data, LLMs and time series, Istanbul" width="100%">
+## Sümmeyye Feyza Yıldız
 
-<br>
+Physics Engineering student at İstanbul Medeniyet University, working on data and AI.
 
-Physics engineering student at İstanbul Medeniyet University.
-Interested in real-world data, local LLMs and time series, and especially in one question: how do we know a model's answer is right?
+[LinkedIn](https://www.linkedin.com/in/feyza-yildiz) · [Kaggle](https://www.kaggle.com/feyzayildizz) · Istanbul
 
-<br>
+---
 
-<p>
-  <a href="https://github.com/sfeyzayildiz/kap-triage"><img src="assets/project-kap-triage.svg" alt="kap-triage" width="49%"></a>
-  <a href="https://github.com/sfeyzayildiz/mahmutbey-traffic-forecast"><img src="assets/project-mahmutbey.svg" alt="mahmutbey-traffic-forecast" width="49%"></a>
-</p>
-<p>
-  <a href="https://github.com/sfeyzayildiz/Akbank-Makine-Ogrenmesi-Bootcamp"><img src="assets/project-akbank.svg" alt="akbank-ml-bootcamp" width="49%"></a>
-</p>
+### Projects
 
-<sub>→ <a href="https://mahmutbey-traffic.streamlit.app">live demo: mahmutbey traffic forecast</a></sub>
+| Project | What it does | Measured result |
+|---|---|---|
+| [**KAP Triage**](https://github.com/sfeyzayildiz/kap-triage) | A local LLM system that reads Borsa İstanbul disclosures, checks contract amounts and sends unclear items to a person | 1 silent error in 100 unseen disclosures |
+| [**Mahmutbey traffic forecast**](https://github.com/sfeyzayildiz/mahmutbey-traffic-forecast) | Hourly traffic speed forecasts 1–3 h ahead for an Istanbul junction, from IBB open data | MAE 2.72 km/h one hour ahead (seasonal baseline 4.62); 90% intervals cover 89–91% |
+| [**Akbank ML Bootcamp**](https://github.com/sfeyzayildiz/Akbank-Makine-Ogrenmesi-Bootcamp) | My first ML project: income classification on the UCI Adult data | 8 models compared; XGBoost best at 0.866 cross-validated accuracy |
 
-<br>
+KAP Triage is a research prototype, selected as one of five BTK Akademi final projects awarded internship support (Dec 2026). The traffic forecast has a [live demo](https://mahmutbey-traffic.streamlit.app) that replays the test period.
 
-<sub><code>python · pandas · tensorflow · xgboost · scikit-learn · mlflow · ollama · langgraph · fastapi · duckdb · docker · git</code></sub>
+### Tools
+
+Python · pandas · SQL (DuckDB) · scikit-learn · XGBoost · TensorFlow · MLflow · Ollama · LangGraph · FastAPI · Docker · Git · GitHub Actions
