@@ -21,4 +21,4 @@ KAP Triage is a research prototype, not in live use. It was selected as one of f
 
 ### Tools
 
-Python · pandas · SQL (DuckDB) · scikit-learn · XGBoost · TensorFlow · MLflow · Ollama · LangGraph · FastAPI · Docker · Git · GitHub Actions
+Python · pandas · SQL (DuckDB) · scikit-learn · XGBoost · PyTorch · Hugging Face (Transformers, PEFT/LoRA) · sentence-transformers · FAISS · RAG · Ollama · LangGraph · TensorFlow · MLflow · FastAPI · Docker · Git · GitHub Actions
